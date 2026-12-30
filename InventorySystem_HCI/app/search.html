@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search - StockWise</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="search">
+<main>
+<h1>Search</h1>
+<div class="card grid"><label>Product name<input id="q" type="search"></label><label>Category<select id="cat"></select></label><label>Status<select id="stat"><option value="">Any status</option><option value="ok">In stock</option><option value="warn">Low stock</option><option value="bad">Out of stock</option></select></label></div><div class="card" id="out"></div>
+</main>
+<script src="js/data.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
